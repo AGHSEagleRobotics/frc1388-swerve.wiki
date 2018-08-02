@@ -1,4 +1,4 @@
-### About this project
+## About this project
 
 Let's face it.  Swerve drive is just cool.
 
@@ -9,9 +9,10 @@ The team purchased a Robonauts Revolution swerve module, and a couple members of
 
 Fast forward to 2018.
 After competition season, several of our team members were inspired by the performance of a couple swerve robots we competed with, and got serious about it.
-This time, we've invested in a full set (plus spare) of AndyMark Swerve & Steer modules.
+This time, we've invested in a full set of AndyMark Swerve & Steer modules.
 Plus motor controllers.
 Plus encoders.
+Plus spares.
 Yikes, that's a lot of investment for a summer program, for a small-town team like ours.
 
 So far, the project has been getting a little traction, and we're starting out by developing the control system rather than attacking a mechanical design first.
