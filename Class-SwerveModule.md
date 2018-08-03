@@ -9,8 +9,9 @@ A drive motor encoder (speed and/or position) is a future consideration.
 Parameters:
 * SpeedController **driveMotor** - The motor which turns the drive wheel
 * SpeedController **steerMotor** - The motor which steers the swerve drive module
-* AnalogInput **steerEncoder** - An analog sensor such as a potentiometer or analog rotary encoder
-* Encoder **driveEncoder** - Quadrature encoder.
+* AnalogInput **steerEncoder** - An analog sensor such as a potentiometer or analog rotary encoder,
+  which indicates the absolute position (angle) of the steering unit.
+* Encoder **driveEncoder** - Quadrature encoder on the drive system.
   Future use may include speed control and/or distance measurement.
 
 ### Methods
