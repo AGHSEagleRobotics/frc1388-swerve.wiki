@@ -1,3 +1,6 @@
+***
+_This page represents an overview of expected features, and should not be interpreted as a design specification._
+***
 This class manages a swerve module's drive and steering motors, based on input from the user interface (operator controls, autonomous controls, swerve drive inputs, etc), and a steering angle encoder and (optionally) drive motor encoder.
 
 ### Constructors
