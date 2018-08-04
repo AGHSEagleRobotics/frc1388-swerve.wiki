@@ -10,17 +10,22 @@ Drive and steer motors are required, as is the steer angle encoder.
 A drive motor encoder (speed and/or position) is a future consideration.
 
 Parameters:
-* SpeedController **driveMotor** - The motor which turns the drive wheel
-* SpeedController **steerMotor** - The motor which steers the swerve drive module
-* AnalogInput **steerEncoder** - An analog sensor such as a potentiometer or analog rotary encoder,
+* SpeedController **driveMotor**  
+  The motor which turns the drive wheel
+* SpeedController **steerMotor**  
+  The motor which steers the swerve drive module
+* AnalogInput **steerEncoder**  
+  An analog sensor such as a potentiometer or analog rotary encoder,
   which indicates the absolute position (angle) of the steering unit.
-* Encoder **driveEncoder** - Quadrature encoder on the drive system.
+* Encoder **driveEncoder**  
+  Quadrature encoder on the drive system.
   Future use may include speed control and/or distance measurement.
 
 ### Methods
 
-* void **setDrivePwr**(double pwr) - Set the drive motor power.
-  This function must be called periodically.
-* void **setSteerAngle**(double angle) - Set the steer angle.
-  This function must be called periodically.
-* double **getSteerAngle**() - Returns the current steering angle of the swerve module
+* void **setDrivePwr**(double pwr)  
+  Set the drive motor power.  This function must be called periodically.
+* void **setSteerAngle**(double angle)  
+  Set the steer angle.  This function must be called periodically.
+* double **getSteerAngle**()  
+  Returns the current steering angle of the swerve module
