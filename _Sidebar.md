@@ -1,3 +1,4 @@
 [[Home]]  
 [[Architecture]]  
+[[Design]]  
 [[About]]  
