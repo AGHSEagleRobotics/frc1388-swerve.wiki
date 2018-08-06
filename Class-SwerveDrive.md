@@ -11,10 +11,10 @@ This class will be roughly modeled after similar [WPILib](http://first.wpi.edu/F
 
 Constructors for this module will specify the four independent swerve modules.
 
-* [SwerveModule](Class-SwerveModule) **leftFront**
-* [SwerveModule](Class-SwerveModule) **rightFront**
-* [SwerveModule](Class-SwerveModule) **leftRear**
-* [SwerveModule](Class-SwerveModule) **rightRear**
+* [SwerveModule](Class-SwerveModule) **frontLeftModule**
+* [SwerveModule](Class-SwerveModule) **rearLeftModule**
+* [SwerveModule](Class-SwerveModule) **frontRightModule**
+* [SwerveModule](Class-SwerveModule) **rearRightModule**
 
 ### Methods
 
