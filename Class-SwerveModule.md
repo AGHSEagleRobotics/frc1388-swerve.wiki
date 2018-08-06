@@ -27,5 +27,7 @@ Parameters:
   Set the drive motor power.  This function must be called periodically.
 * void **setSteerAngle**(double angle)  
   Set the steer angle.  This function must be called periodically.
+* void **setSteerEncoderOffset**(double angle)  
+  Specifies the zero-degree angle of the encoder relative to the zero-degree robot reference.
 * double **getSteerAngle**()  
   Returns the current steering angle of the swerve module
