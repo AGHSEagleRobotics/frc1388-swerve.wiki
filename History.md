@@ -10,5 +10,5 @@ This is an overview of events in the development of this project.
 * Development started on TrikeBot control project
 
 ### August 2018
-* _Planned_: First test of the SwerveModule code on TrikeBot
+* First test of the SwerveModule code on TrikeBot
 
